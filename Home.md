@@ -318,6 +318,15 @@ git config --global user.name ""
 
 git config --global user.email 
 
+
+Navigate to the directory and type:
+git init
+git status
+git add helloWorld.txt
+git status
+git commit -m "Commit hello world text doc"
+
+
 initialize ASAP when starting project b/c that's when history starts
 
 git status
