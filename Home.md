@@ -323,6 +323,7 @@ Navigate to the directory and type:
 git init
 git status
 git add helloWorld.txt
+git add .
 git status
 git commit -m "Commit hello world text doc"
 
